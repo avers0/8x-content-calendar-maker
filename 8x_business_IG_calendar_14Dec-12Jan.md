@@ -13,15 +13,15 @@ Slots 2 and 3: 12 posts per pillar, never the same pillar twice in a day. The ta
 | Mon 12-14 | Faceless reel | Go viral: influencers | MOF | Screen recording + voiceover | Write a hook with a number in it: 3 examples | Spare | To write |
 | Tue 12-15 | Talking-head reel | Depends on script | - | Talking-head reel | Depends on what gets shipped | Post | Script ready: pick one |
 | Tue 12-15 | Carousel | Go viral: influencers | MOF | Data carousel: network-data pill + 1 stat, 3 steps with LinkedIn mockups and a TEMPLATE box, 8x close | Hooks that held up: 3 first lines that beat the author's usual post | Post | To write (needs network-data stat) |
-| Tue 12-15 | Faceless reel | Earn money | MOF | Kinetic text | 5 things you can sell to a LinkedIn audience | Spare | To write |
+| Tue 12-15 | Faceless reel | Earn money | MOF | Text over b-roll | What a B2B brand brief asks a LinkedIn creator for, line by line | Spare | To write |
 | Wed 12-16 | Talking-head reel | Depends on script | - | Talking-head reel | Depends on what gets shipped | Post | Script ready: pick one |
 | Wed 12-16 | Motion-graphic reel | Go viral: influencers | MOF | Motion graphic | How to write an art-of satire post in 5 steps | Post | To write |
-| Wed 12-16 | Faceless reel | Earn money | MOF | Screen recording + voiceover | Make your LinkedIn profile say what you get paid for: 4 fixes | Spare | To write |
+| Wed 12-16 | Faceless reel | Earn money | MOF | Screen recording + voiceover | Show a brand your LinkedIn followers are its buyers: 3 screenshots | Spare | To write |
 | Thu 12-17 | Talking-head reel | Depends on script | - | Talking-head reel | Depends on what gets shipped | Post | Script ready: pick one |
 | Thu 12-17 | Carousel | Pitching / case studies | MOF | Data carousel: network-data pill + 1 stat, 3 steps with LinkedIn mockups and a TEMPLATE box, 8x close | How 8x gets your launch in front of buyers: 3 steps | Post | To write (needs network-data stat) |
 | Thu 12-17 | Faceless reel | Go viral: influencers | MOF | Text over b-roll | 5 LinkedIn post formats you can make without a design tool | Spare | To write |
 | Fri 12-18 | Talking-head reel | Depends on script | - | Talking-head reel | Depends on what gets shipped | Post | Script ready: pick one |
-| Fri 12-18 | Motion-graphic reel | Earn money | MOF | Motion graphic | Every way creators earn on LinkedIn, on one screen | Post | To write |
+| Fri 12-18 | Motion-graphic reel | Earn money | MOF | Motion graphic | Paid post vs your own post: what changes and what stays yours | Post | To write |
 | Fri 12-18 | Faceless reel | Go viral: influencers | MOF | Split screen: before / after | One idea as a text post and as a carousel | Spare | To write |
 | Sat 12-19 | Talking-head reel | Depends on script | - | Talking-head reel | Depends on what gets shipped | Post | Script ready: pick one |
 | Sat 12-19 | Motion-graphic reel | Go viral: influencers | MOF | Motion graphic | The teach-list post, line by line: hook, number, steps, done | Spare | To write |
@@ -35,7 +35,7 @@ Slots 2 and 3: 12 posts per pillar, never the same pillar twice in a day. The ta
 | Date | Slot | Pillar | Funnel | Format | Title / hook | With presenter | Status |
 |---|---|---|---|---|---|---|---|
 | Mon 12-21 | Talking-head reel | Depends on script | - | Talking-head reel | Depends on what gets shipped | Post | Script ready: pick one |
-| Mon 12-21 | Motion-graphic reel | Earn money | MOF | Motion graphic | Where LinkedIn creator money actually comes from | Post | To write (check facts) |
+| Mon 12-21 | Motion-graphic reel | Earn money | MOF | Motion graphic | 4 topics B2B brands pay LinkedIn creators to post about | Post | To write |
 | Mon 12-21 | Faceless reel | Pitching / case studies | TOF | Kinetic text | What 8x does, in 30 seconds | Spare | To write |
 | Tue 12-22 | Talking-head reel | Depends on script | - | Talking-head reel | Depends on what gets shipped | Post | Script ready: pick one |
 | Tue 12-22 | Carousel | Ghostwriting / Echo | MOF | Data carousel: network-data pill + 1 stat, 3 steps with LinkedIn mockups and a TEMPLATE box, 8x close | Why AI-drafted posts get scrolled past: 3 edits | Post | To write (needs network-data stat) |
@@ -68,7 +68,7 @@ Slots 2 and 3: 12 posts per pillar, never the same pillar twice in a day. The ta
 | Tue 12-29 | Faceless reel | Earn money | MOF | Screen recording + voiceover | Write a paid LinkedIn post that still sounds like you: 3 steps | Spare | To write |
 | Wed 12-30 | Talking-head reel | Depends on script | - | Talking-head reel | Depends on what gets shipped | Post | Script ready: pick one |
 | Wed 12-30 | Motion-graphic reel | Go viral: influencers | MOF | Motion graphic | Post your year-end milestone without it reading like a humblebrag | Post | To write |
-| Wed 12-30 | Faceless reel | Earn money | MOF | Text over b-roll | Where your profile should send people who want to pay you | Spare | To write |
+| Wed 12-30 | Faceless reel | Earn money | MOF | Screen recording + voiceover | Label a paid LinkedIn post the right way | Spare | To write (check facts) |
 | Thu 12-31 | Talking-head reel | Depends on script | - | Talking-head reel | Depends on what gets shipped | Post | Script ready: pick one |
 | Thu 12-31 | Carousel | Go viral: brands | MOF | Data carousel: network-data pill + 1 stat, 3 steps with LinkedIn mockups and a TEMPLATE box, 8x close | Turn a customer win into a post buyers trust: 3 parts | Post | To write (needs network-data stat) |
 | Thu 12-31 | Faceless reel | Pitching / case studies | BOF | Screen recording + voiceover | Case study walkthrough: a launch week on 8x | Spare | To write (needs campaign data) |
