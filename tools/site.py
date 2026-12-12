@@ -76,7 +76,7 @@ def page(title, desc, css, body):
 
 
 # ---------- home ----------
-PILLARS = [("B", "Go viral: brands"), ("I", "Go viral: influencers"), ("M", "Earn money on LinkedIn and X"),
+PILLARS = [("B", "Go viral: brands"), ("I", "Go viral: influencers"), ("M", "Earn money on LinkedIn"),
            ("E", "Ghostwriting / Echo"), ("P", "8x pitching itself")]
 counts = {"Carousel": 0, "Motion-graphic reel": 0, "Faceless reel": 0}
 for r in rows:
