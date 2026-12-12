@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Handoff: content calendar maker</title><meta name="description" content="How to build an Instagram content calendar for any brand."><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75,800;75,900;100,400;100,600&display=swap" rel="stylesheet"><style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#12121c);--ink:light-dark(#14142b,#ecebff);--mute:light-dark(#5d5d78,#a6a5c4);
+--line:light-dark(#e4e3f3,#2c2b44);--cell:light-dark(#f7f7fd,#1a1a29);--brand:#818BF4;--deep:light-dark(#4b4fc9,#a9b0ff);
+--B:light-dark(#c9cffc,#3a428f);--I:light-dark(#ddd0fd,#55408f);--M:light-dark(#c8ecd5,#25603f);--E:light-dark(#fbdcc0,#7a4a22);--P:light-dark(#f6cde2,#7a2f57)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Archivo,system-ui,sans-serif}
+a{color:var(--deep)}a:focus-visible{outline:3px solid var(--deep);outline-offset:2px}
+nav{display:flex;gap:20px;flex-wrap:wrap;padding:14px max(4vw,16px);background:var(--brand);font-size:15px}
+nav a{color:#fff;text-decoration:none;font-weight:600}nav a:hover{text-decoration:underline}
+nav .home{font:900 20px/1 Archivo;font-stretch:75%;margin-right:auto}
+.wrap{max-width:1080px;margin:0 auto;padding:0 max(4vw,16px)}
+h1,h2,h3{font-family:Archivo;font-stretch:75%;font-weight:900;line-height:1.08}
+
+article{max-width:760px;margin:0 auto;padding:28px max(4vw,16px) 60px}
+article h1{font-size:clamp(34px,5vw,52px);margin:10px 0 16px}
+article h2{font-size:30px;margin:44px 0 12px;padding-top:12px;border-top:1px solid var(--line)}
+article h3{font-size:22px;margin:28px 0 8px}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:14px 0;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}th{background:var(--cell)}
+code{background:var(--cell);border-radius:4px;padding:1px 5px;font-size:.9em}
+pre{background:var(--cell);border-radius:10px;padding:14px;overflow-x:auto}pre code{padding:0}
+hr{border:0;border-top:1px solid var(--line);margin:32px 0}
+</style></head><body><nav aria-label="Site"><a class="home" href="index.html">8x content calendar</a><a href="calendar.html">Calendar</a><a href="handoff.html">Handoff</a><a href="https://github.com/avers0/8x-content-calendar-maker">GitHub</a></nav><article><h1>Handoff: Instagram content calendar maker (any vertical)</h1>
+<p>How the 8x.business calendar (14 Dec 2026 to 12 Jan 2027) was built, written so the same method works for any brand or vertical. Swap in the new brand's inputs, follow the steps, and run the same checks.</p>
+<p>Reference build: <code>Downloads/8x-business-ig-calendar/</code>
+- <code>calendar.html</code>: the interactive page (also published as a Claude artifact)
+- <code>8x_business_IG_calendar_14Dec-12Jan.xlsx / .docx / .md / .json</code>: the same calendar as files
+- <code>tools/cal5.py</code>: builds the calendar data (<code>cal5.json</code>)
+- <code>tools/out5.py</code>: writes the xlsx, docx, md and json from that data</p>
+<hr />
+<h2>1. Inputs to collect before building</h2>
+<table>
+<thead>
+<tr>
+<th>Input</th>
+<th>What you need</th>
+<th>8x example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Brand and audience</td>
+<td>What the brand sells, to whom, and the words it never uses</td>
+<td>B2B creator marketplace + Echo (AI voice twin). Never say "agency".</td>
+</tr>
+<tr>
+<td>Platform</td>
+<td>One platform only, unless told otherwise</td>
+<td>Instagram only (whiteboard said X/IG/FB, cut to IG)</td>
+</tr>
+<tr>
+<td>Pillars and split</td>
+<td>4-5 pillars with percentages, and what each one means (ask, don't read it off the name)</td>
+<td>Go viral for brands / for influencers, earn money, ghostwriting/Echo, pitching = 8x pitching itself + case studies</td>
+</tr>
+<tr>
+<td>Date range</td>
+<td>Start and end dates, posts per day</td>
+<td>30 days, 2 posts a day</td>
+</tr>
+<tr>
+<td>Written scripts</td>
+<td>Every script doc, with reviewer comments</td>
+<td>v1/v2/v3 script docs; Ayesha's comments</td>
+</tr>
+<tr>
+<td>Research library</td>
+<td>Reference reels, formats, hooks, CTAs</td>
+<td>LinkedIn reel research + creator hunt</td>
+</tr>
+<tr>
+<td>The live account</td>
+<td>Every post already published</td>
+<td>@8x.business, 12 posts (4-12 Dec)</td>
+</tr>
+<tr>
+<td>House rules</td>
+<td>Banned words, number rules, caption format, CTA rules, design specs</td>
+<td>No client names, no exact numbers, no em dashes; carousels 1440x1800</td>
+</tr>
+<tr>
+<td>Presenter</td>
+<td>Is someone on camera for sure?</td>
+<td>Unsure, so slots were built to work either way</td>
+</tr>
+</tbody>
+</table>
+<p>Ask for anything missing. Do not guess pillars or house rules.</p>
+<hr />
+<h2>2. Calendar structure (the part that carries over)</h2>
+<p><strong>Three slots a day, two go out.</strong></p>
+<table>
+<thead>
+<tr>
+<th>Slot</th>
+<th>What</th>
+<th>Needs a presenter?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Talking-head reel</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Informative carousel on 2 fixed weekdays (Tue/Thu), a motion-graphic reel on every other day</td>
+<td>No</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Informative faceless reel</td>
+<td>No</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>With a presenter:</strong> slot 1 plus slot 2 on weekdays, or slot 1 plus slot 3 on weekends.</li>
+<li><strong>Without a presenter:</strong> slots 2 and 3. The month still ships 2 posts a day.</li>
+</ul>
+<p><strong>Slot 1 is open, not dated.</strong> Each day reads "Depends on what gets shipped". The ready scripts sit in a pick list next to the calendar, with any deadlines noted (for example "post before 20 Dec"). The person filming picks what's ready. Do not lock script topics to dates.</p>
+<p><strong>Carousels are a few a week, not daily.</strong> On every other day slot 2 is a motion-graphic reel, so most days are reels only.</p>
+<p><strong>Balance the pillars over slots 2 and 3</strong> (60 posts, so 12 per pillar for 5 pillars). Never use the same pillar twice in one day. Slot 1's pillar depends on which script gets shipped, so leave it out of the balance.</p>
+<hr />
+<h2>3. Steps</h2>
+<ol>
+<li><strong>Read the brand inputs</strong> (section 1). Save the pillar split and house rules somewhere the next session can find them.</li>
+<li><strong>Audit the live account.</strong></li>
+<li>Open the profile and list every post: date, type, topic, hook, CTA.</li>
+<li>Logged out, Instagram shows about 12 posts. Read captions from each post page's <code>og:description</code>.</li>
+<li>For carousels, step through <code>?img_index=N</code> and note how each slide is built.</li>
+<li>Write down two things: (a) the topics already covered, (b) the informative style the account already uses.</li>
+<li><strong>Collect the scripts.</strong></li>
+<li>Read every script doc and its comments. Any script with a reviewer comment is out, not on hold, unless the user says otherwise.</li>
+<li>Drop scripts that repeat a posted topic.</li>
+<li>Drop scripts the brand doesn't want (for 8x: outreach, how-to-pitch, media kits, brand-deal skits).</li>
+<li>The rest is the slot 1 pick list.</li>
+<li><strong>Write the informative carousels</strong> in the account's own house style (section 4). Use only topics the account already covers for its core buyer.</li>
+<li><strong>Write the motion-graphic reels</strong> (about 20). These are teach-lists, step-by-steps and explainers across the pillars, sourced from the research library. Note any dates (holiday, year-end).</li>
+<li><strong>Write the faceless reels</strong> (30). Keep them informative: screen recording + voiceover, text over b-roll, kinetic text, or a before/after split. No POV skits or meme reels unless the user asks for satire.</li>
+<li><strong>Arrange.</strong> Run a backtracking solver (<code>tools/cal5.py</code>):</li>
+<li>Carousels go only on the fixed weekdays.</li>
+<li>Slot 2 and slot 3 never share a pillar on the same day.</li>
+<li>Respect each item's date window.</li>
+<li>Check that each pillar lands on 12.</li>
+<li><strong>Check repeats and bans</strong> across all slots: posted topics, overlap between slots, banned words, em dashes, client names, exact numbers.</li>
+<li><strong>Output.</strong></li>
+<li>xlsx with tabs: Calendar, Talking-head scripts, Left out, Already posted, Mix.</li>
+<li>docx, md and json.</li>
+<li>The interactive page:<ul>
+<li>presenter switch, pillar and slot filters, a post detail panel, mix bars;</li>
+<li>the pick list, the left-out list and the posted list;</li>
+<li>notes.</li>
+</ul>
+</li>
+<li>Preview the page locally, then publish it as an artifact.</li>
+<li><strong>Hand back.</strong> List what changed, what was left out and why, and what still needs input (real stats, facts to check, campaign data).</li>
+</ol>
+<hr />
+<h2>4. How to copy an account's informative style</h2>
+<p>Don't invent a carousel format. Study the account's best informative posts slide by slide and write down the pattern. For 8x it was:</p>
+<ol>
+<li><strong>Cover:</strong> a source label ("From our LinkedIn network data") and one big stat.</li>
+<li><strong>3 numbered steps,</strong> each with a UI mockup (a LinkedIn comment, profile or post) and sometimes a small bar chart.</li>
+<li><strong>A TEMPLATE box</strong> the reader can copy, e.g. <code>Comment "[word]" and I'll send [the exact thing]</code>.</li>
+<li><strong>Close:</strong> the brand's pitch in 3 steps, "Link in bio", and a send line ("Send this to whoever writes your posts").</li>
+<li>5-6 slides, brand colours, the same typeface.</li>
+</ol>
+<p>Each carousel brief should spell out the stat to pull, the 3 steps, and the template. The stat must come from real data. Mark it "needs stat" until it does.</p>
+<hr />
+<h2>5. Rules learned from feedback (apply to every vertical)</h2>
+<ul>
+<li>A script with a reviewer comment is removed, not parked in a bank.</li>
+<li>Check the live account first. Nothing in the calendar should repeat a posted topic, even from another angle.</li>
+<li>Informative means the account's own topics for its core buyer, not side topics (8x: no media kits, no creator-pricing carousels).</li>
+<li>No outreach or how-to-pitch posts unless the brand asks for them.</li>
+<li>Faceless reels teach. Skits only if asked.</li>
+<li>Carousels only a few days a week. Motion-graphic reels fill the rest.</li>
+<li>The talking-head slot stays open: a ready list, not fixed topics per date.</li>
+<li>A "pitching" or "sales" pillar means the brand pitching itself (what it does, who it's for, how it works, anonymised case studies), not teaching the audience to pitch. Space these out: never on back-to-back days.</li>
+<li>No data claims you can't back up. Leave a "needs stat" or "check facts" flag.</li>
+</ul>
+<hr />
+<h2>6. Adapting to a new vertical</h2>
+<ol>
+<li>Copy <code>tools/cal5.py</code>. Replace the lists:</li>
+<li><code>PN</code>: pillar names.</li>
+<li><code>TH</code>: ready scripts (source for the pick list).</li>
+<li><code>CA</code>: carousels.</li>
+<li><code>MG</code>: motion-graphic reels.</li>
+<li><code>FL</code>: faceless reels.</li>
+<li><code>LEFT</code>: left out, with the reason.</li>
+<li><code>POSTED</code>: already posted.</li>
+</ol>
+<p>Each item is <code>(pillar, funnel, format, title, reference)</code>.
+2. Set <code>start</code> and the carousel weekdays (<code>d.weekday() in (1,3)</code>, where Mon=0).
+3. Edit <code>win()</code> for dated items.
+4. Make sure the counts allow an even split: slot 2 + slot 3 items per pillar = 60 / number of pillars.
+5. Run <code>py -3 cal5.py</code>. It prints pillar counts with and without a presenter, then writes the JSON.
+6. Update <code>RULE</code> and <code>NOTES</code> in <code>tools/out5.py</code>, set the output folder and file names, and run it.
+7. Rebuild the page:
+   - Reuse <code>calendar.html</code>: replace the <code>const D=</code> data line, plus the header text, notes and pillar colours (<code>--B --I --M --E --P</code>).
+   - Preview it with <code>py -3 -m http.server 8765 --bind 127.0.0.1</code>.
+   - Publish as a new artifact.</p>
+<p><strong>Funnel and CTA defaults:</strong>
+- TOF satire: tag/send.
+- MOF teach: save/comment.
+- BOF: DM keyword or "Link in bio".
+- Carousels: "Link in bio" + a send line.</p>
+<p><strong>Caption format (8x):</strong> 3 lines, then "Link in bio.", then the brand hashtags. Swap in the new brand's own format.</p>
+<hr />
+<h2>7. Open items on the 8x calendar (for reference)</h2>
+<ul>
+<li>All 9 carousels need a real stat from network data.</li>
+<li>The 8x case studies (1 carousel, 3 motion-graphic reels, 1 faceless reel) need real 8x campaigns with names removed.</li>
+<li>Check facts in the creator payout reel and the ghostwriter brief carousel.</li>
+<li>Only the 12 newest posts were checked (logged out). If the account has older posts, check those too.</li>
+</ul></article></body></html>
