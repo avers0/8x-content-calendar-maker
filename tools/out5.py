@@ -39,6 +39,7 @@ NOTES=['Talking-head slot is open: shoot whichever ready script gets shipped tha
 'Only the 12 newest posts load without logging in to Instagram. If the account has older posts, check them too.',
 'Carousels: Tue and Thu only, 9 in total, only on topics the account already covers (LinkedIn tactics for B2B founders and brands, no creator-money topics), built like the posted ones: network-data pill and one stat on slide 1, 3 numbered steps with LinkedIn mockups and a TEMPLATE box, then the 8x close with Link in bio and "Send this to whoever writes your posts". Each needs a real stat from network data.',
 'Other days, slot 2 is a motion-graphic reel. No presenter needed for slots 2 and 3.',
+'Earn money pillar = how to earn as a creator on LinkedIn and X: revenue sharing, subscriptions, newsletters, ghostwriting, paid posts. Platform rules change, so check facts before filming.',
 'Pitching pillar = 8x pitching itself: how 8x works, who it is for, creator matching, and anonymised 8x campaign case studies. Never two pitch posts on back-to-back days.',
 'Dated: holiday posts reel goes out before 24 Dec; year-end reels late Dec.',
 'Need input: founder-post-to-sales-call reel (8 Jan) needs a real anonymised 8x campaign; creator payout reel (11 Jan) and the ghostwriter brief carousel need facts checked.']

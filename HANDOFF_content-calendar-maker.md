@@ -106,6 +106,7 @@ Each carousel brief should spell out the stat to pull, the 3 steps, and the temp
 - Faceless reels teach. Skits only if asked.
 - Carousels only a few days a week. Motion-graphic reels fill the rest.
 - The talking-head slot stays open: a ready list, not fixed topics per date.
+- An "earn money" pillar for 8x means how to earn as a creator on LinkedIn and X (revenue sharing, subscriptions, newsletters, ghostwriting, paid posts), not the brand side of a deal. Platform payout rules change: mark those posts "check facts".
 - A "pitching" or "sales" pillar means the brand pitching itself (what it does, who it's for, how it works, anonymised case studies), not teaching the audience to pitch. Space these out: never on back-to-back days.
 - No data claims you can't back up. Leave a "needs stat" or "check facts" flag.
 

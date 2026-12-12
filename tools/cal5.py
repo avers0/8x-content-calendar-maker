@@ -42,16 +42,16 @@ CA=[('P','MOF',CF,'How 8x gets your launch in front of buyers: 3 steps','8x self
 ('P','BOF',CF,'Case study: a product launch posted by 8x creators','8x case study, real 8x campaign, anonymised. Steps: the brief / who posted / what came back. No client name, no exact numbers')]
 MG=[('P','BOF','Motion graphic','How a launch on 8x runs, day by day','8x self-pitch'),
 ('I','MOF','Motion graphic','How to write an art-of satire post in 5 steps','dibratto art-of series, pashagrozdov'),
-('M','MOF','Motion graphic','Same sponsored post, written twice. One reads like an ad.','creator.emyl, jno.ugc'),
+('M','MOF','Motion graphic','Every way creators earn on LinkedIn and X, on one screen','Creator income on LinkedIn/X'),
 ('I','MOF','Motion graphic','The teach-list post, line by line: hook, number, steps, done','robin_linkerpro, dibratto 101 series'),
 ('B','TOF','Motion graphic','6 holiday posts B2B brands can ship without getting roasted','Seasonal. Post before 24 Dec'),
-('M','MOF','Motion graphic','3 kinds of B2B brand deal: one post, a series, an ambassadorship','kreettanam, tashmeetkaur_'),
+('M','MOF','Motion graphic','X creator revenue sharing: who qualifies and how you get paid','Creator income on LinkedIn/X; check platform facts'),
 ('E','MOF','Motion graphic','Your voice in 7 words: the do and don\'t list to write before anyone writes for you','Echo voice; mitismoments'),
 ('M','MOF','Motion graphic','From 1,000 followers to your first paid post: the order to do things in','laraacostar, itsmeganlieu'),
 ('E','MOF','Motion graphic','6 questions that capture how you actually talk','Echo voice interview; ai.sakshii'),
 ('B','TOF','Motion graphic','2026 on LinkedIn in 6 formats: what B2B brands should keep for 2027','Year-end recap. Post 27-31 Dec'),
 ('I','MOF','Motion graphic','Post your year-end milestone without it reading like a humblebrag','Year-end. Post 29 Dec-2 Jan'),
-('M','MOF','Motion graphic','What a good B2B brief tells a creator, line by line','8x marketplace'),
+('M','MOF','Motion graphic','LinkedIn vs X for creator income: where each one pays','Creator income on LinkedIn/X; check platform facts'),
 ('I','MOF','Motion graphic','One LinkedIn post, turned into an Instagram reel in 4 steps','Library reels carry over to IG'),
 ('M','MOF','Motion graphic','Ghostwriting as a side income: what to learn first','starter_story, im_roy_lee'),
 ('B','MOF','Motion graphic','Nothing to launch this month? 5 posts B2B brands can still ship','dmitrihasideas, andyhillocks'),
@@ -72,12 +72,12 @@ FL=[('P','BOF','Screen recording + voiceover','Watch a brief go from form to app
 ('I','MOF','Kinetic text','Why a weekly series beats posting at random','robin_linkerpro, dibratto series'),
 ('I','MOF','Screen recording + voiceover','Your post analytics: the 3 numbers worth checking','LinkedIn analytics'),
 ('I','MOF','Text over b-roll','Where to find post ideas when you think you have none','Teach-list format'),
-('M','MOF','Text over b-roll','4 signs a B2B brand will be a good client for a creator','8x marketplace'),
-('M','MOF','Screen recording + voiceover','Write a post for a brand in your own voice: 3 steps','8x marketplace'),
-('M','MOF','Kinetic text','What B2B brands check before picking a LinkedIn creator','8x marketplace'),
-('M','MOF','Split screen: before / after','A creator\'s paid LinkedIn post, before and after the edit','8x marketplace'),
-('M','MOF','Screen recording + voiceover','Track every paid post in one simple sheet','Earn-money teach reels'),
-('M','MOF','Text over b-roll','How to tell a brand a draft won\'t work for your audience','8x marketplace'),
+('M','MOF','Kinetic text','5 things you can sell to a LinkedIn audience','Creator income on LinkedIn/X'),
+('M','MOF','Screen recording + voiceover','Set up X Subscriptions in 4 steps','Creator income on LinkedIn/X; check platform facts'),
+('M','MOF','Screen recording + voiceover','Start a LinkedIn newsletter that can earn: 3 steps','Creator income on LinkedIn/X; check platform facts'),
+('M','MOF','Split screen: before / after','One X thread, turned into a paid newsletter issue','Creator income on LinkedIn/X'),
+('M','MOF','Screen recording + voiceover','Your X revenue dashboard: the 3 numbers worth checking','Creator income on LinkedIn/X; check platform facts'),
+('M','MOF','Text over b-roll','Where your profile should send people who want to pay you','Creator income on LinkedIn/X'),
 ('E','MOF','Split screen: before / after','A founder\'s voice note vs the post it became','Echo voice angle'),
 ('E','MOF','Screen recording + voiceover','Spot AI-sounding lines in your own drafts: 5 words to cut','AI slop angle'),
 ('E','MOF','Kinetic text','How many edit rounds with a ghostwriter is normal','Ghostwriting'),
@@ -129,7 +129,7 @@ for i,d in enumerate(days):
         if kind=='Talking-head reel': p,f,fm,t,ref='X','-','Talking-head reel','Depends on what gets shipped','Pick any script from the ready list'
         if kind=='Talking-head reel': st='Script ready: pick one'
         elif 'anonymised' in ref: st='To write (needs campaign data)'
-        elif 'payout' in ref or '(check)' in ref: st='To write (check facts)'
+        elif 'payout' in ref or '(check)' in ref or 'check platform facts' in ref: st='To write (check facts)'
         elif kind=='Carousel': st='To write (needs network-data stat)'
         else: st='To write'
         pw=(s==1) or (s==2 and not we) or (s==3 and we)
